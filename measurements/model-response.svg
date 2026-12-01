@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="720" height="265" preserveAspectRatio="xMinYMin meet" viewBox="0 0 720 265" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="720" height="265"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-265)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="720" height="265" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(96%,97%,98%); fill-rule: evenodd;"/>
+			<text x="25" y="230" style="font-family: Helvetica-Bold; font-size: 23px;fill: rgb(9%,18%,28%); stroke:none;" transform="translate(0,460) scale(1,-1)">Step response at the same PID tuning</text>
+			<text x="25" y="206" style="font-family: Helvetica; font-size: 14px;fill: rgb(9%,18%,28%); stroke:none;" transform="translate(0,412) scale(1,-1)">Host replay of the 57 °C setpoint. The plant runs in software in both cases.</text>
+			<path d="M 54,55 L 574,55 Z" style="stroke: rgb(72%,78%,84%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="36.772" y="51" style="font-family: Helvetica; font-size: 13px;fill: rgb(9%,18%,28%); stroke:none;" transform="translate(0,102) scale(1,-1)">0</text>
+			<path d="M 54,83 L 574,83 Z" style="stroke: rgb(72%,78%,84%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="36.772" y="79" style="font-family: Helvetica; font-size: 13px;fill: rgb(9%,18%,28%); stroke:none;" transform="translate(0,158) scale(1,-1)">2</text>
+			<path d="M 54,111 L 574,111 Z" style="stroke: rgb(72%,78%,84%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="36.772" y="107" style="font-family: Helvetica; font-size: 13px;fill: rgb(9%,18%,28%); stroke:none;" transform="translate(0,214) scale(1,-1)">4</text>
+			<path d="M 54,139 L 574,139 Z" style="stroke: rgb(72%,78%,84%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="36.772" y="135" style="font-family: Helvetica; font-size: 13px;fill: rgb(9%,18%,28%); stroke:none;" transform="translate(0,270) scale(1,-1)">6</text>
+			<path d="M 54,167 L 574,167 Z" style="stroke: rgb(72%,78%,84%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="36.772" y="163" style="font-family: Helvetica; font-size: 13px;fill: rgb(9%,18%,28%); stroke:none;" transform="translate(0,326) scale(1,-1)">8</text>
+			<text x="50.386" y="34" style="font-family: Helvetica; font-size: 13px;fill: rgb(9%,18%,28%); stroke:none;" transform="translate(0,68) scale(1,-1)">0</text>
+			<text x="154.386" y="34" style="font-family: Helvetica; font-size: 13px;fill: rgb(9%,18%,28%); stroke:none;" transform="translate(0,68) scale(1,-1)">2</text>
+			<text x="258.386" y="34" style="font-family: Helvetica; font-size: 13px;fill: rgb(9%,18%,28%); stroke:none;" transform="translate(0,68) scale(1,-1)">4</text>
+			<text x="362.386" y="34" style="font-family: Helvetica; font-size: 13px;fill: rgb(9%,18%,28%); stroke:none;" transform="translate(0,68) scale(1,-1)">6</text>
+			<text x="466.386" y="34" style="font-family: Helvetica; font-size: 13px;fill: rgb(9%,18%,28%); stroke:none;" transform="translate(0,68) scale(1,-1)">8</text>
+			<text x="566.772" y="34" style="font-family: Helvetica; font-size: 13px;fill: rgb(9%,18%,28%); stroke:none;" transform="translate(0,68) scale(1,-1)">10</text>
+			<polyline points="54 55, 64.4 71.69038, 74.8 86.79246, 85.2 100.4574, 95.6 112.8219, 106 124.0098, 116.4 134.133, 126.8 140.2995, 137.2 146.8482, 147.6 150.4083, 158 153.5397, 168.4 154.8862, 178.8 155.9116, 189.2 156.0691, 199.6 156.1424, 210 155.8849, 220.4 155.6819, 230.8 155.3984, 241.2 155.2064, 251.6 155.021, 262 154.9111, 272.4 154.8227, 282.8 154.7807, 293.2 154.7524, 303.6 154.7466, 314 154.7454, 324.4 154.7524, 334.8 154.7588, 345.2 154.7668, 355.6 154.7727, 366 154.778, 376.4 154.7814, 386.8 154.7839, 397.2 154.7852, 407.6 154.786, 418 154.7862, 428.4 154.7862, 438.8 154.786, 449.2 154.7858, 459.6 154.7855, 470 154.7854, 480.4 154.7852, 490.8 154.7851, 501.2 154.785, 511.6 154.785, 522 154.785, 532.4 154.785, 542.8 154.785, 553.2 154.785, 563.6 154.785, 574 154.785" style="stroke: rgb(8%,37%,62%); stroke-linecap: butt; stroke-width: 2.4; fill: None; fill-rule: evenodd;"/>
+			<polyline points="54 55, 64.4 75.86298, 74.8 94.74057, 85.2 111.8217, 95.6 127.2774, 106 141.2622, 116.4 140.8643, 126.8 151.4296, 137.2 148.7414, 147.6 156.2294, 158 152.1216, 168.4 157.688, 178.8 153.1376, 189.2 157.6711, 199.6 153.2594, 210 157.2353, 220.4 153.1946, 230.8 156.8097, 241.2 153.1802, 251.6 156.498, 262 153.2448, 272.4 156.2834, 282.8 153.3569, 293.2 156.1275, 303.6 153.4842, 314 156.0019, 324.4 153.6081, 334.8 155.8918, 345.2 153.7215, 355.6 155.7914, 366 153.8231, 376.4 155.699, 386.8 153.914, 397.2 155.6143, 407.6 153.9956, 418 155.537, 428.4 154.0693, 438.8 155.4668, 449.2 154.1361, 459.6 155.403, 470 154.1966, 480.4 155.3453, 490.8 154.2516, 501.2 155.293, 511.6 154.3014, 522 155.2455, 532.4 154.3465, 542.8 155.2025, 553.2 154.3875, 563.6 155.1635, 574 154.4246" style="stroke: rgb(63%,25%,14%); stroke-linecap: butt; stroke-width: 2.4; fill: None; fill-rule: evenodd;"/>
+			<text x="54" y="181" style="font-family: Helvetica; font-size: 12px;fill: rgb(9%,18%,28%); stroke:none;" transform="translate(0,362) scale(1,-1)">Plant output (V)</text>
+			<text x="263.6295" y="10" style="font-family: Helvetica; font-size: 13px;fill: rgb(9%,18%,28%); stroke:none;" transform="translate(0,20) scale(1,-1)">Simulated time (s)</text>
+			<path d="M 590,142 L 612,142 Z" style="stroke: rgb(8%,37%,62%); stroke-linecap: butt; stroke-width: 3;"/>
+			<text x="619" y="138" style="font-family: Helvetica; font-size: 13px;fill: rgb(9%,18%,28%); stroke:none;" transform="translate(0,276) scale(1,-1)">Nominal</text>
+			<path d="M 590,114 L 612,114 Z" style="stroke: rgb(63%,25%,14%); stroke-linecap: butt; stroke-width: 3;"/>
+			<text x="619" y="110" style="font-family: Helvetica; font-size: 13px;fill: rgb(9%,18%,28%); stroke:none;" transform="translate(0,220) scale(1,-1)">Gain +25%</text>
+		</g>
+	</g>
+</svg>

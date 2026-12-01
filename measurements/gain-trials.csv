@@ -1,0 +1,13 @@
+Quantity,Nominal model,Plant gain +25%
+Displayed voltage reference,7.128 V,7.128 V
+Peak output voltage,7.224 V,7.335 V
+Voltage overshoot,1.35%,2.90%
+Peak indicated temperature,57.55°C,58.29°C
+Estimated peak time,2.8 s,2.2 s
+Estimated 10–90% rise time,1.4 s,1.2 s
+Estimated 2% settling time,2.0 s,3.6 s
+Steady input voltage,5.689 V,4.552 V
+Steady output voltage,7.128 V,about 7.128 V
+Steady indicated temperature,56.91°C,56.91°C
+Reported release interval,200 ms,200 ms
+Reported late count,0,0
